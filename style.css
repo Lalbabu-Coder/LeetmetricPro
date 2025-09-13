@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: rgb(30, 67, 67);
+    color: white;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: rgb(14, 14, 14);
+    padding: 20px;
+    border-radius: 8px;
+    width: 50%;
+    max-width: 600px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+h1 {
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.user-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.user-input-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+#user-input {
+    width: 100%;
+    padding: 0.4rem 0.6rem;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+#search-btn {
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #299f5d;
+    color: white;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+#search-btn:hover {
+    background-color: #23834d;
+}
+
+/* Progress Circles */
+.circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #299f5d;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: white;
+    font-weight: 700;
+    background: conic-gradient(#299f5d var(--progress-degree, 0deg), #070f09 0deg);
+    flex-direction: column;
+}
+
+.circle span {
+    position: relative;
+    z-index: 2;
+    font-size: 14px;
+}
+
+.progress {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+/* ✅ Card Container */
+.card-container {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+/* ✅ Individual Card */
+.card {
+    background: #1d1d1d;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    min-width: 120px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease-in-out, background 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background: #252525;
+}
+
+/* ✅ Card Title */
+.card h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #bbb;
+    font-weight: normal;
+}
+
+/* ✅ Card Value */
+.card p {
+    font-size: 18px;
+    font-weight: bold;
+    color: #29cf6d;
+}
